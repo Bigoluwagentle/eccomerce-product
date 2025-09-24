@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>E-commerce product page</title>
+</head>
+<body>
+
+  <div id="mobile">
+    <img src="images/icon-close.svg" id="closes" alt="">
+    <nav>
+      <a href="#">Collections</a>
+      <a href="#">Men</a>
+      <a href="#">Women</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+  <div id="container">
+    <section>
+      <nav>
+        <img src="images/icon-close.svg" id="close" alt="">
+      </nav>
+      <aside>
+        <article id="article1">
+          <img src="images/icon-previous.svg" id="previous" alt="">
+          <img src="images/image-product-1.jpg" id="containerProduct" alt="">
+          <img src="images/icon-next.svg" id="next" alt="">
+        </article>
+        <article>
+          <img src="images/image-product-1-thumbnail.jpg" alt="">
+          <img src="images/image-product-2-thumbnail.jpg" alt="">
+          <img src="images/image-product-3-thumbnail.jpg" alt="">
+          <img src="images/image-product-4-thumbnail.jpg" alt="">
+        </article>
+      </aside>
+    </section>
+  </div>
+
+
+  <header>
+    <section>
+      <img src="images/icon-menu.svg" id="menu" alt="">
+      <img src="images/logo.svg" alt="">
+      <nav>
+        <a href="#">Collections</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </section>
+    <section>
+      <li id="li">3</li>
+      <img src="images/icon-cart.svg" id="cart" alt="">
+      <img src="images/image-avatar.png" id="avatar" alt="">
+    </section>
+  </header>
+
+  <div id="wrapper">
+    <h2>Cart</h2>
+    <div id="emptyCart">
+      <p>Your cart is empty.</p>
+    </div>
+
+    <div id="fillCart">
+      <nav>
+        <img src="images/image-product-1-thumbnail.jpg" alt="">
+        <div>
+          <img src="images/icon-delete.svg" id="delete" alt="">
+          <p>Fall Limited Edition Sneakers</p>
+          <span>$125.00 x</span>
+          <span class="quantity">3</span>
+          <label id="price">$375.00</label>
+        </div>
+      </nav>
+      <button>Checkout</button>
+    </div>
+  </div>
+
+  <main>
+    <section id="imageContainer">
+      <img src="images//image-product-1.jpg" id="product" alt="">
+      <nav>
+        <img src="images/image-product-1-thumbnail.jpg" alt="">
+        <img src="images/image-product-2-thumbnail.jpg" alt="">
+        <img src="images/image-product-3-thumbnail.jpg" alt="">
+        <img src="images/image-product-4-thumbnail.jpg" alt="">
+      </nav>
+    </section>
+
+    <section class="contentContainer">
+      <span>Sneaker Company</span>
+      <h1>Fall Limited Edition Sneakers</h1>
+      <p>These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+      <div>
+        <h2>$125.00</h2>
+        <li>50%</li>
+      </div>
+      <li>$250.00</li>
+      <aside>
+        <div>
+          <img src="images/icon-minus.svg" id="minus" alt="">
+          <p id="count">0</p>
+          <img src="images/icon-plus.svg" id="plus" alt="">
+        </div>
+        <button id="addToCart">
+          <img src="images/icon-cart2.svg" alt="">
+          Add to cart 
+        </button>
+      </aside>
+    </section>
+  </main>
+</body>
+<script src="app.js"></script>
+</html>
